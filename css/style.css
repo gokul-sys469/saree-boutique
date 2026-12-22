@@ -88,6 +88,8 @@ h1, h2 { text-transform: uppercase; color: var(--color-ink); }
 .js .toast { opacity: 0; transform: translate(-50%, 8px); transition: opacity var(--duration-fast) linear, transform var(--duration-medium) var(--ease-out); }
 .js .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+html:not(.js) :is(.sticker, .toast, .bag .count) { display: none; }
+
 /* ---- collection ---- */
 .more section { scroll-margin-top: 0; }
 .collection { padding-block: 112px var(--section-gap); }
