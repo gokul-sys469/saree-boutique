@@ -4,7 +4,7 @@ const SHOP = {
   phone: "",      // shown only when filled in
   instagram: "",  // full link, shown only when filled in
   address: { en: "Sample address: your shop, street and town, Kerala", ml: "സാമ്പിൾ വിലാസം: നിങ്ങളുടെ കട, റോഡ്, ടൗൺ, കേരളം" },
-  hours: { en: "Sample hours: Monday to Saturday, 10 am to 8 pm", ml: "സാമ്പിൾ സമയം: തിങ്കൾ മുതൽ ശനി വരെ, രാവിലെ 10 – രാത്രി 8" },
+  hours: { en: "Sample hours: Monday to Saturday, 10 am to 8 pm", ml: "സാമ്പിൾ സമയം: തിങ്കൾ മുതൽ ശനി വരെ, രാവിലെ 10 മുതൽ രാത്രി 8 വരെ" },
   map: "Kerala"   // the address to show on the map
 };
 const SIZES = [34, 36, 38, 40, 42];
