@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add sarees, PERLÉ demo</title>
+<meta name="description" content="Demo page where the shop owner adds sarees.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Baloo+Chettan+2:wght@500;600;800&amp;family=Manrope:wght@500;700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="owner">
+<header class="bar"><nav data-label="menu" aria-label="Main menu"><a href="./#shop" data-t="backShop">Back to the shop</a></nav><a class="logo" href="./">PERLÉ</a><div class="tools"><button class="lang" type="button" lang="ml">മലയാളം</button></div></header>
+<main class="wrap">
+  <div>
+    <h1 data-t="ownerTitle">Add a saree</h1>
+    <p data-t="ownerIntro">Fill this in and the saree appears in the shop straight away.</p>
+    <p class="warn" data-t="ownerDemo">Demo: sarees you add are saved only in this browser. The real version will have a login and show them to every customer.</p>
+    <form autocomplete="off">
+      <label><span data-t="photo">Photo</span> <small data-t="photoHint">A tall photo works best.</small><input type="file" name="photo" accept="image/*"></label>
+      <div class="preview"></div>
+      <div class="two"><label><span data-t="nameEn">Name in English</span><input name="n" required maxlength="40" pattern=".*\S.*"></label><label><span data-t="nameMl">Name in Malayalam (optional)</span><input name="ml" lang="ml" maxlength="40"></label></div>
+      <div class="two"><label><span data-t="price">Price in rupees</span><input name="p" type="number" required min="1" max="1000000" step="1"></label><label><span data-t="colour">Colour and fabric</span><input name="c" required maxlength="60" pattern=".*\S.*"><small data-t="colourHint">For example: Cream and gold kasavu</small></label></div>
+      <label><span data-t="desc">Description (optional)</span><textarea name="d" rows="3" maxlength="300"></textarea></label>
+      <fieldset><legend data-t="kind">Type</legend><div id="kinds"></div></fieldset>
+      <fieldset><legend data-t="fest">Collection (optional)</legend><div id="collections"></div></fieldset>
+      <p class="msg" role="status"></p>
+      <button class="btn" type="submit" data-t="save">Add to shop</button>
+    </form>
+  </div>
+  <aside>
+    <h2 tabindex="-1" data-t="yours">Sarees you added</h2>
+    <ul class="rows mine"></ul>
+    <a class="btn line" href="./#shop" data-t="view">See it in the shop</a>
+  </aside>
+</main>
+<script src="../shop.js"></script>
+<script src="strings.js"></script>
+<script src="items.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
